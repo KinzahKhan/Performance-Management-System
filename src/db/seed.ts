@@ -346,8 +346,8 @@ async function main() {
   // Default settings placeholders (SMTP left blank — configure in Control Panel)
   // ---------------------------------------------------------------------
   await db.insert(settings).values([
-    { key: "company_name", value: "Numbers.pk" },
-    { key: "smtp_from_name", value: "Numbers.pk Performance System" },
+    { key: "company_name", value: "Swich" },
+    { key: "smtp_from_name", value: "Swich Performance System" },
   ]);
 
   // ---------------------------------------------------------------------

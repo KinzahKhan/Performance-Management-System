@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Performance Management | Numbers.pk",
+  title: "Performance Management | Swich",
   description: "Quarterly performance management, appraisals & increment/promotion workflow.",
 };
 

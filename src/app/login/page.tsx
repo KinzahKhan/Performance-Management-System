@@ -20,7 +20,7 @@ export default async function LoginPage() {
             PM
           </div>
           <h1 className="text-2xl font-semibold text-white tracking-tight">Performance Management</h1>
-          <p className="text-sm text-slate-400 mt-1">Numbers.pk</p>
+          <p className="text-sm text-slate-400 mt-1">Swich</p>
         </div>
         <div className="card">
           <LoginForm />
